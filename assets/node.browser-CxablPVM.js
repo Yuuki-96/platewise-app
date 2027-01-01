@@ -1,0 +1,2 @@
+/*! Platewise 2.0.0 (c) 2027 Yuuki-96. All rights reserved. Copying or rehosting needs written permission. */
+import{a as e}from"./error-ZsWT1XDW.js";var t=function(t){return new Proxy({},{get(n,r){if(typeof r!=`symbol`)throw new e(`\`${t}.${r}\` is not available in this environment; it needs a Node.js-compatible runtime`)}})}(`path`);export{t as path};
